@@ -1,0 +1,20 @@
+To buld a map on tiago, we do as follows:
+
+
+1. connect to tiago：ssh pal@192.168.1.200
+   password：pal
+
+2. run following Instructions
+
+roslaunch tiago_bringup tiago_bringup.launch robot:=steel end_effector:=pal-gripper public_sim:=false
+
+roslaunch tiago_2dnav mapping.launch
+
+3. open rviz，add robot_model, map, tf, laser_scan, camera
+
+4. manipulate tiago using controller or open a new terminal and run following:
+   
+   roslaunch tiago_teleop tiago_teleop_key.launch
+
+5. save the map
+   rosrun map_server map_saver -f /home/pal/maps/storing_groceries_map

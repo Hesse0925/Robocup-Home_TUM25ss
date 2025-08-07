@@ -1,0 +1,9 @@
+<launch>
+  <!--  map_server，load saved maps -->
+  <!-- <node name="map_server" pkg="map_server" type="map_server" args="/home/yu-ubuntu/ros/workspaces/system_integration_ws/src/real_maps/maps/my_room_map.yaml"/> -->
+
+  <!-- begin localization -->
+  <include file="$(find tiago_localization)/launch/tiago_localization.launch"/>
+  <param name="spin_speed" value="-0.5"/>
+  <param name="covariance_threshold" value="0.1"/>
+</launch>

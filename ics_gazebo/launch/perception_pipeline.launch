@@ -1,0 +1,10 @@
+<launch>
+  <!-- 1. YOLO object detection -->
+  <include file="$(find object_detection_world)/launch/object_detection_world.launch" />
+
+  <!-- 2. Plane segmentation -->
+  <include file="$(find plane_segmentation)/launch/plane_segmentation_tiago.launch" />
+
+  <!-- 3. Object labeling -->
+  <include file="$(find object_labeling)/launch/object_labeling.launch" />
+</launch>

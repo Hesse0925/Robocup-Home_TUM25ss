@@ -1,0 +1,4 @@
+<launch>
+  <node name="detection_filter_node" pkg="yolo_detection_filter" type="detection_filter_node.py" output="screen" />
+</launch>
+
